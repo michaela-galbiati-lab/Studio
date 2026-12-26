@@ -31,3 +31,7 @@ A publicação usa `build/`.
 - `src/index.js`: ponto de entrada.
 - `src/App.test.js`: testes do briefing e interação.
 - `public/index.html`: metadados.
+
+## Portal do cliente (demonstração)
+O briefing mantém objetivo, etapa, disciplinas, abrangência, estimativa de complexidade e download TXT, e inclui seis seleções de contexto (projeto, público, resultado, intenção, prazo desejado e critério de sucesso).
+O portal usa exclusivamente localStorage: não há cadastro real, senha, e-mail, backend, dados pessoais, contratação, pagamento ou envio externo. É possível criar espaço de demonstração, salvar/editar rascunho, simular envio, comparar três propostas fictícias, escolher uma delas, simular mensagens e respostas, marcar como lidas e apagar o espaço. O orçamento e o cronograma são exemplos, não cotação. Não utilizar o fluxo para coleta real.
